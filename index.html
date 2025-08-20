@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jogo do Alvo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎯 Jogo do Alvo</h1>
+    <div class="info">
+      <button id="startBtn">Iniciar Jogo</button>
+      <span>Pontuação: <span id="score">0</span></span>
+      <span>Tempo: <span id="time">30</span>s</span>
+    </div>
+    <div class="game-area" id="gameArea">
+      <!-- Alvo será inserido aqui dinamicamente -->
+    </div>
+    <div id="gameOver" class="hidden">
+      <h2>Fim de Jogo!</h2>
+      <p>Sua pontuação: <span id="finalScore">0</span></p>
+      <button onclick="startGame()">Jogar Novamente</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
